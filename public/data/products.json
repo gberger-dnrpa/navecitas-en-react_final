@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Nave Control de Droides",
+    "description": "La Nave de Control de Droides clase Lucrehulk fue una de las muchas naves de guerra utilizadas por la Federación de Comercio y la Armada Separatista, y posiblemente el arma más importante de sus arsenales. Las naves de control de droides se utilizaron para coordinar los ejércitos de droides de combate.",
+    "price": 12500000000000,
+    "image": "/img/naves/nave-control-droides.jpg",
+    "category": "infrestructura"
+  },
+  {
+    "id": 2,
+    "name": "Destructor Estelar",
+    "description": "El Destructor Estelar es una imponente nave capital de guerra con forma de daga, utilizada principalmente como la columna vertebral de la flota del Imperio Galáctico.",
+    "price": 11000500000000,
+    "image": "/img/naves/destructor-estelar.jpg",
+    "category": "infrestructura"
+  },
+  {
+    "id": 3,
+    "name": "Crucero Nubian",
+    "description": "Fabricada por el Diseño Colectivo Nubiano y ensamblada en Naboo, destaca por su casco de cromo pulido reflectante. Fue concebida como un transporte diplomático y no portaba armamento pesado de fábrica, confiando su seguridad a potentes escudos deflectores.",
+    "price": 800000000000,
+    "image": "/img/naves/crucero-nubian.jpg",
+    "category": "infrestructura"
+  },
+  {
+    "id": 4,
+    "name": "Caza X-Wing",
+    "description": "Los cazas estelares X-wing , eran un tipo de Caza Caracterizado por suss distintivas Alas en forma de S que se veian como un carácter X de la escritura Galáctica En la formación del ataque. Estaban armados con cuatro láser, uno en cada ala y lanzadores de torpedos de protones en el fuselaje.",
+    "price": 38000000000,
+    "image": "/img/naves/x-wing.jpg",
+    "category": "batalla"
+  },
+  {
+    "id": 5,
+    "name": "Tie Fighter",
+    "description": "El TIE Fighter fue diseñado para ser utilizado como nave de ataque de corto alcance, despegando desde instalaciones imperiales cercanas.",
+    "price": 43000000000,
+    "image": "/img/naves/tie-fighter.jpg",
+    "category": "batalla"
+  },
+  {
+    "id": 6,
+    "name": "Caza Estelar N1",
+    "description": "El caza estelar N-1, era un caza usado por el gobierno de Naboo durante los últimos días de la República Galáctica y los días tempranos del Imperio Galáctico para defensa, patrullaje, y trabajos de escolta.",
+    "price": 46500000000,
+    "image": "/img/naves/caza-estelar-n1.jpg",
+    "category": "batalla"
+  },
+  {
+    "id": 7,
+    "name": "Halcon Milenario",
+    "description": "El Halcón Milenario (Millennium Falcon) es un carguero ligero corelliano YT-1300F de la saga Star Wars, famoso por ser la nave de contrabando de Han Solo y Chewbacca.",
+    "price": 60000000000,
+    "image": "/img/naves/halcon-milenario.jpg",
+    "category": "batalla"
+  },
+  {
+    "id": 8,
+    "name": "Halcon Nubiano",
+    "description": "Halcón Nubiano es una actualización del carguero ligero corelliano YT-1300F, realizado por la empresa Nubian, para las próximas misiones.",
+    "price": 80000000000,
+    "image": "/img/naves/halcon-nubiano.jpg",
+    "category": "batalla"
+  }
+]
